@@ -11,7 +11,7 @@
     "astronomical_twilight_end": "5:12 PM",
     "day_length": 35679,
     "sunrise_score": 3,
-    "sunset_score": 4,
+    "sunset_score": 3,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -20,39 +20,7 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T21:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 9
-        },
-        "fog_score": 0.9
-      },
-      {
-        "time": "2026-12-11T22:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 7
-        },
-        "fog_score": 0.7
-      },
-      {
-        "time": "2026-12-11T23:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 6
-        },
-        "fog_score": 0.6
-      },
-      {
-        "time": "2026-12-12T00:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 33
-        },
-        "fog_score": 3.3
-      },
-      {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T15:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 28
@@ -60,60 +28,92 @@
         "fog_score": 2.8
       },
       {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-12T16:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 42
+          "total": 21
         },
-        "fog_score": 4.2
+        "fog_score": 2.1
       },
       {
-        "time": "2026-12-12T03:00:00",
+        "time": "2026-12-12T17:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 63
+          "total": 17
         },
-        "fog_score": 6.3
+        "fog_score": 1.7
       },
       {
-        "time": "2026-12-12T04:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 30
+          "total": 13
         },
-        "fog_score": 3.0
+        "fog_score": 1.3
       },
       {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-12T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 58
+          "total": 13
         },
-        "fog_score": 5.8
+        "fog_score": 1.3
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 49
+          "total": 0.0
         },
-        "fog_score": 4.9
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 48
+          "total": 0.0
         },
-        "fog_score": 4.8
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 54
+          "total": 0.0
         },
-        "fog_score": 5.4
+        "fog_score": 0.0
+      },
+      {
+        "time": "2026-12-12T23:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 0.0
+        },
+        "fog_score": 0.0
+      },
+      {
+        "time": "2026-12-13T00:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 0.0
+        },
+        "fog_score": 0.0
+      },
+      {
+        "time": "2026-12-13T01:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 3
+        },
+        "fog_score": 0.3
+      },
+      {
+        "time": "2026-12-13T02:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 0.0
+        },
+        "fog_score": 0.0
       }
     ],
     "twilight_phases": [
@@ -127,12 +127,16 @@
         "label": "Golden Hour",
         "start": "6:49 AM",
         "end": "7:49 AM",
-        "avg_fog_score": null
+        "avg_fog_score": 2.8
       }
     ],
-    "recommended_shoot_time": null,
-    "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:10.264464+00:00"
+    "recommended_shoot_time": {
+      "time": "6:49 AM",
+      "phase": "Golden Hour",
+      "fog_score": 2.8
+    },
+    "summary_text": "Best time to shoot: 6:49 AM \u2014 low fog (2.8) during Golden Hour.",
+    "updated_at": "2026-12-12T23:42:31.074215+00:00"
   },
   "palm-springs": {
     "sunrise": "6:42 AM",
@@ -146,7 +150,7 @@
     "astronomical_twilight_end": "5:06 PM",
     "day_length": 35747,
     "sunrise_score": 3,
-    "sunset_score": 3,
+    "sunset_score": 4,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -155,79 +159,15 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T21:00:00",
+        "time": "2026-12-12T15:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 12
+          "total": 47
         },
-        "fog_score": 1.2
+        "fog_score": 4.7
       },
       {
-        "time": "2026-12-11T22:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 9
-        },
-        "fog_score": 0.9
-      },
-      {
-        "time": "2026-12-11T23:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 7
-        },
-        "fog_score": 0.7
-      },
-      {
-        "time": "2026-12-12T00:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 0.0
-        },
-        "fog_score": 0.0
-      },
-      {
-        "time": "2026-12-12T01:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 14
-        },
-        "fog_score": 1.4
-      },
-      {
-        "time": "2026-12-12T02:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 67
-        },
-        "fog_score": 6.7
-      },
-      {
-        "time": "2026-12-12T03:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 53
-        },
-        "fog_score": 5.3
-      },
-      {
-        "time": "2026-12-12T04:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 57
-        },
-        "fog_score": 5.7
-      },
-      {
-        "time": "2026-12-12T05:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 30
-        },
-        "fog_score": 3.0
-      },
-      {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-12T16:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 37
@@ -235,20 +175,84 @@
         "fog_score": 3.7
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-12T17:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 16
+          "total": 28
         },
-        "fog_score": 1.6
+        "fog_score": 2.8
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 18
+          "total": 22
         },
-        "fog_score": 1.8
+        "fog_score": 2.2
+      },
+      {
+        "time": "2026-12-12T19:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 0.0
+        },
+        "fog_score": 0.0
+      },
+      {
+        "time": "2026-12-12T20:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 0.0
+        },
+        "fog_score": 0.0
+      },
+      {
+        "time": "2026-12-12T21:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 0.0
+        },
+        "fog_score": 0.0
+      },
+      {
+        "time": "2026-12-12T22:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 0.0
+        },
+        "fog_score": 0.0
+      },
+      {
+        "time": "2026-12-12T23:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 0.0
+        },
+        "fog_score": 0.0
+      },
+      {
+        "time": "2026-12-13T00:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 0.0
+        },
+        "fog_score": 0.0
+      },
+      {
+        "time": "2026-12-13T01:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 0.0
+        },
+        "fog_score": 0.0
+      },
+      {
+        "time": "2026-12-13T02:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 3
+        },
+        "fog_score": 0.3
       }
     ],
     "twilight_phases": [
@@ -262,12 +266,16 @@
         "label": "Golden Hour",
         "start": "6:42 AM",
         "end": "7:42 AM",
-        "avg_fog_score": null
+        "avg_fog_score": 4.7
       }
     ],
-    "recommended_shoot_time": null,
-    "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:11.464052+00:00"
+    "recommended_shoot_time": {
+      "time": "6:42 AM",
+      "phase": "Golden Hour",
+      "fog_score": 4.7
+    },
+    "summary_text": "Best time to shoot: 6:42 AM \u2014 low fog (4.7) during Golden Hour.",
+    "updated_at": "2026-12-12T23:42:31.472763+00:00"
   },
   "san-francisco": {
     "sunrise": "7:16 AM",
@@ -280,8 +288,8 @@
     "astronomical_twilight_begin": "6:46 AM",
     "astronomical_twilight_end": "5:20 PM",
     "day_length": 34487,
-    "sunrise_score": 8,
-    "sunset_score": 9,
+    "sunrise_score": 5,
+    "sunset_score": 3,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -290,39 +298,31 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T21:00:00",
+        "time": "2026-12-12T15:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 59
+          "total": 16
         },
-        "fog_score": 5.9
+        "fog_score": 1.6
       },
       {
-        "time": "2026-12-11T22:00:00",
+        "time": "2026-12-12T16:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 71
+          "total": 14
         },
-        "fog_score": 7.1
+        "fog_score": 1.4
       },
       {
-        "time": "2026-12-11T23:00:00",
+        "time": "2026-12-12T17:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 74
+          "total": 9
         },
-        "fog_score": 7.4
+        "fog_score": 0.9
       },
       {
-        "time": "2026-12-12T00:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 0.0
-        },
-        "fog_score": 0.0
-      },
-      {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 7
@@ -330,47 +330,23 @@
         "fog_score": 0.7
       },
       {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-12T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 7
+          "total": 8
         },
-        "fog_score": 0.7
+        "fog_score": 0.8
       },
       {
-        "time": "2026-12-12T03:00:00",
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 3
+          "total": 20
         },
-        "fog_score": 0.3
+        "fog_score": 2.0
       },
       {
-        "time": "2026-12-12T04:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 55
-        },
-        "fog_score": 5.5
-      },
-      {
-        "time": "2026-12-12T05:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 57
-        },
-        "fog_score": 5.7
-      },
-      {
-        "time": "2026-12-12T06:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 1
-        },
-        "fog_score": 0.1
-      },
-      {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 0.0
@@ -378,12 +354,44 @@
         "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 0.0
         },
         "fog_score": 0.0
+      },
+      {
+        "time": "2026-12-12T23:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 0.0
+        },
+        "fog_score": 0.0
+      },
+      {
+        "time": "2026-12-13T00:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 0.0
+        },
+        "fog_score": 0.0
+      },
+      {
+        "time": "2026-12-13T01:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 0.0
+        },
+        "fog_score": 0.0
+      },
+      {
+        "time": "2026-12-13T02:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 4
+        },
+        "fog_score": 0.4
       }
     ],
     "twilight_phases": [
@@ -391,18 +399,22 @@
         "label": "Civil Twilight",
         "start": "6:46 AM",
         "end": "7:16 AM",
-        "avg_fog_score": null
+        "avg_fog_score": 1.6
       },
       {
         "label": "Golden Hour",
         "start": "7:16 AM",
         "end": "8:16 AM",
-        "avg_fog_score": null
+        "avg_fog_score": 1.4
       }
     ],
-    "recommended_shoot_time": null,
-    "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:12.658411+00:00"
+    "recommended_shoot_time": {
+      "time": "7:16 AM",
+      "phase": "Golden Hour",
+      "fog_score": 1.4
+    },
+    "summary_text": "Best time to shoot: 7:16 AM \u2014 low fog (1.4) during Golden Hour.",
+    "updated_at": "2026-12-12T23:42:32.661840+00:00"
   },
   "san-diego": {
     "sunrise": "6:41 AM",
@@ -416,7 +428,7 @@
     "astronomical_twilight_end": "5:10 PM",
     "day_length": 36079,
     "sunrise_score": 3,
-    "sunset_score": 9,
+    "sunset_score": 6,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -425,100 +437,100 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T21:00:00",
+        "time": "2026-12-12T15:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 59
+          "total": 53
         },
-        "fog_score": 5.9
+        "fog_score": 5.3
       },
       {
-        "time": "2026-12-11T22:00:00",
+        "time": "2026-12-12T16:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 45
+          "total": 43
         },
-        "fog_score": 4.5
+        "fog_score": 4.3
       },
       {
-        "time": "2026-12-11T23:00:00",
+        "time": "2026-12-12T17:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 39
+          "total": 31
         },
-        "fog_score": 3.9
+        "fog_score": 3.1
       },
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 89
+          "total": 23
         },
-        "fog_score": 8.9
+        "fog_score": 2.3
       },
       {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 90
+          "total": 0.0
         },
-        "fog_score": 9.0
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 60
+          "total": 1
         },
-        "fog_score": 6.0
+        "fog_score": 0.1
       },
       {
-        "time": "2026-12-12T03:00:00",
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 55
+          "total": 10
         },
-        "fog_score": 5.5
+        "fog_score": 1.0
       },
       {
-        "time": "2026-12-12T04:00:00",
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 72
+          "total": 1
         },
-        "fog_score": 7.2
+        "fog_score": 0.1
       },
       {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 77
+          "total": 0.0
         },
-        "fog_score": 7.7
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 85
+          "total": 0.0
         },
-        "fog_score": 8.5
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 90
+          "total": 0.0
         },
-        "fog_score": 9.0
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-13T02:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 41
+          "total": 0.0
         },
-        "fog_score": 4.1
+        "fog_score": 0.0
       }
     ],
     "twilight_phases": [
@@ -532,12 +544,16 @@
         "label": "Golden Hour",
         "start": "6:41 AM",
         "end": "7:41 AM",
-        "avg_fog_score": null
+        "avg_fog_score": 5.3
       }
     ],
-    "recommended_shoot_time": null,
+    "recommended_shoot_time": {
+      "time": "6:41 AM",
+      "phase": "Golden Hour",
+      "fog_score": 5.3
+    },
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:13.488279+00:00"
+    "updated_at": "2026-12-12T23:42:33.059416+00:00"
   },
   "lake-tahoe": {
     "sunrise": "7:10 AM",
@@ -550,7 +566,7 @@
     "astronomical_twilight_begin": "6:39 AM",
     "astronomical_twilight_end": "5:08 PM",
     "day_length": 34031,
-    "sunrise_score": 3,
+    "sunrise_score": 2,
     "sunset_score": 3,
     "moon_phase": {
       "value": 2.99,
@@ -560,95 +576,95 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T21:00:00",
+        "time": "2026-12-12T15:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 72
+          "total": 18
         },
-        "fog_score": 7.2
+        "fog_score": 1.8
       },
       {
-        "time": "2026-12-11T22:00:00",
+        "time": "2026-12-12T16:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 78
+          "total": 18
         },
-        "fog_score": 7.8
+        "fog_score": 1.8
       },
       {
-        "time": "2026-12-11T23:00:00",
+        "time": "2026-12-12T17:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 82
+          "total": 18
         },
-        "fog_score": 8.2
+        "fog_score": 1.8
       },
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 55
+          "total": 17
         },
-        "fog_score": 5.5
+        "fog_score": 1.7
       },
       {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 65
+          "total": 4
         },
-        "fog_score": 6.5
+        "fog_score": 0.4
       },
       {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 33
+          "total": 19
         },
-        "fog_score": 3.3
+        "fog_score": 1.9
       },
       {
-        "time": "2026-12-12T03:00:00",
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 16
+          "total": 2
         },
-        "fog_score": 1.6
+        "fog_score": 0.2
       },
       {
-        "time": "2026-12-12T04:00:00",
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 25
+          "total": 0.0
         },
-        "fog_score": 2.5
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 37
+          "total": 8
         },
-        "fog_score": 3.7
+        "fog_score": 0.8
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 37
+          "total": 6
         },
-        "fog_score": 3.7
+        "fog_score": 0.6
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 43
+          "total": 29
         },
-        "fog_score": 4.3
+        "fog_score": 2.9
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-13T02:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 30
@@ -661,18 +677,22 @@
         "label": "Civil Twilight",
         "start": "6:39 AM",
         "end": "7:10 AM",
-        "avg_fog_score": null
+        "avg_fog_score": 1.8
       },
       {
         "label": "Golden Hour",
         "start": "7:10 AM",
         "end": "8:10 AM",
-        "avg_fog_score": null
+        "avg_fog_score": 1.8
       }
     ],
-    "recommended_shoot_time": null,
-    "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:14.258649+00:00"
+    "recommended_shoot_time": {
+      "time": "6:39 AM",
+      "phase": "Civil Twilight",
+      "fog_score": 1.8
+    },
+    "summary_text": "Best time to shoot: 6:39 AM \u2014 low fog (1.8) during Civil Twilight.",
+    "updated_at": "2026-12-12T23:42:33.478356+00:00"
   },
   "truckee": {
     "sunrise": "7:11 AM",
@@ -686,7 +706,7 @@
     "astronomical_twilight_end": "5:08 PM",
     "day_length": 33949,
     "sunrise_score": 9,
-    "sunset_score": 5,
+    "sunset_score": 4,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -695,100 +715,100 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T21:00:00",
+        "time": "2026-12-12T15:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 76
+          "total": 16
         },
-        "fog_score": 7.6
+        "fog_score": 1.6
       },
       {
-        "time": "2026-12-11T22:00:00",
+        "time": "2026-12-12T16:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 81
+          "total": 12
         },
-        "fog_score": 8.1
+        "fog_score": 1.2
       },
       {
-        "time": "2026-12-11T23:00:00",
+        "time": "2026-12-12T17:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 71
+          "total": 11
         },
-        "fog_score": 7.1
+        "fog_score": 1.1
       },
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T18:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 8
+        },
+        "fog_score": 0.8
+      },
+      {
+        "time": "2026-12-12T19:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 11
+        },
+        "fog_score": 1.1
+      },
+      {
+        "time": "2026-12-12T20:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 45
+        },
+        "fog_score": 4.5
+      },
+      {
+        "time": "2026-12-12T21:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 1
+        },
+        "fog_score": 0.1
+      },
+      {
+        "time": "2026-12-12T22:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 10
+        },
+        "fog_score": 1.0
+      },
+      {
+        "time": "2026-12-12T23:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 11
+        },
+        "fog_score": 1.1
+      },
+      {
+        "time": "2026-12-13T00:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 18
+        },
+        "fog_score": 1.8
+      },
+      {
+        "time": "2026-12-13T01:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 17
+        },
+        "fog_score": 1.7
+      },
+      {
+        "time": "2026-12-13T02:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 50
         },
         "fog_score": 5.0
-      },
-      {
-        "time": "2026-12-12T01:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 47
-        },
-        "fog_score": 4.7
-      },
-      {
-        "time": "2026-12-12T02:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 26
-        },
-        "fog_score": 2.6
-      },
-      {
-        "time": "2026-12-12T03:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 22
-        },
-        "fog_score": 2.2
-      },
-      {
-        "time": "2026-12-12T04:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 28
-        },
-        "fog_score": 2.8
-      },
-      {
-        "time": "2026-12-12T05:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 29
-        },
-        "fog_score": 2.9
-      },
-      {
-        "time": "2026-12-12T06:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 31
-        },
-        "fog_score": 3.1
-      },
-      {
-        "time": "2026-12-12T07:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 30
-        },
-        "fog_score": 3.0
-      },
-      {
-        "time": "2026-12-12T08:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 30
-        },
-        "fog_score": 3.0
       }
     ],
     "twilight_phases": [
@@ -796,18 +816,22 @@
         "label": "Civil Twilight",
         "start": "6:40 AM",
         "end": "7:11 AM",
-        "avg_fog_score": null
+        "avg_fog_score": 1.6
       },
       {
         "label": "Golden Hour",
         "start": "7:11 AM",
         "end": "8:11 AM",
-        "avg_fog_score": null
+        "avg_fog_score": 1.2
       }
     ],
-    "recommended_shoot_time": null,
-    "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:15.023323+00:00"
+    "recommended_shoot_time": {
+      "time": "7:11 AM",
+      "phase": "Golden Hour",
+      "fog_score": 1.2
+    },
+    "summary_text": "Best time to shoot: 7:11 AM \u2014 low fog (1.2) during Golden Hour.",
+    "updated_at": "2026-12-12T23:42:34.668002+00:00"
   },
   "tokyo": {
     "sunrise": "6:41 AM",
@@ -820,8 +844,8 @@
     "astronomical_twilight_begin": "6:12 AM",
     "astronomical_twilight_end": "4:56 PM",
     "day_length": 35192,
-    "sunrise_score": 5,
-    "sunset_score": 4,
+    "sunrise_score": 2,
+    "sunset_score": 3,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -830,100 +854,100 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-12T14:00:00",
+        "time": "2026-12-13T08:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 37
+          "total": 94
         },
-        "fog_score": 3.7
+        "fog_score": 9.4
       },
       {
-        "time": "2026-12-12T15:00:00",
+        "time": "2026-12-13T09:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 29
+          "total": 98
         },
-        "fog_score": 2.9
+        "fog_score": 9.8
       },
       {
-        "time": "2026-12-12T16:00:00",
+        "time": "2026-12-13T10:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 36
+          "total": 100
         },
-        "fog_score": 3.6
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T17:00:00",
+        "time": "2026-12-13T11:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 61
+          "total": 100
         },
-        "fog_score": 6.1
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T18:00:00",
+        "time": "2026-12-13T12:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 66
+          "total": 100
         },
-        "fog_score": 6.6
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T19:00:00",
+        "time": "2026-12-13T13:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 89
+          "total": 100
         },
-        "fog_score": 8.9
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T20:00:00",
+        "time": "2026-12-13T14:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 99
+          "total": 100
         },
-        "fog_score": 9.9
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T21:00:00",
+        "time": "2026-12-13T15:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 90
+          "total": 100
         },
-        "fog_score": 9.0
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T22:00:00",
+        "time": "2026-12-13T16:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 85
+          "total": 100
         },
-        "fog_score": 8.5
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T23:00:00",
+        "time": "2026-12-13T17:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 73
+          "total": 100
         },
-        "fog_score": 7.3
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-13T00:00:00",
+        "time": "2026-12-13T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 93
+          "total": 100
         },
-        "fog_score": 9.3
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-13T01:00:00",
+        "time": "2026-12-13T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 50
+          "total": 100
         },
-        "fog_score": 5.0
+        "fog_score": 10.0
       }
     ],
     "twilight_phases": [
@@ -942,7 +966,7 @@
     ],
     "recommended_shoot_time": null,
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:15.776194+00:00"
+    "updated_at": "2026-12-12T23:42:35.078344+00:00"
   },
   "london": {
     "sunrise": "7:57 AM",
@@ -956,7 +980,7 @@
     "astronomical_twilight_end": "4:31 PM",
     "day_length": 28420,
     "sunrise_score": 7,
-    "sunset_score": 5,
+    "sunset_score": 7,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -965,47 +989,7 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-12T05:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 11
-        },
-        "fog_score": 1.1
-      },
-      {
-        "time": "2026-12-12T06:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 36
-        },
-        "fog_score": 3.6
-      },
-      {
-        "time": "2026-12-12T07:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 38
-        },
-        "fog_score": 3.8
-      },
-      {
-        "time": "2026-12-12T08:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 81
-        },
-        "fog_score": 8.1
-      },
-      {
-        "time": "2026-12-12T09:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 99
-        },
-        "fog_score": 9.9
-      },
-      {
-        "time": "2026-12-12T10:00:00",
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -1013,7 +997,7 @@
         "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T11:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -1021,31 +1005,7 @@
         "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T12:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 98
-        },
-        "fog_score": 9.8
-      },
-      {
-        "time": "2026-12-12T13:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 98
-        },
-        "fog_score": 9.8
-      },
-      {
-        "time": "2026-12-12T14:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 95
-        },
-        "fog_score": 9.5
-      },
-      {
-        "time": "2026-12-12T15:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -1053,7 +1013,71 @@
         "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T16:00:00",
+        "time": "2026-12-13T02:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 90
+        },
+        "fog_score": 9.0
+      },
+      {
+        "time": "2026-12-13T03:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 87
+        },
+        "fog_score": 8.7
+      },
+      {
+        "time": "2026-12-13T04:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 57
+        },
+        "fog_score": 5.7
+      },
+      {
+        "time": "2026-12-13T05:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 71
+        },
+        "fog_score": 7.1
+      },
+      {
+        "time": "2026-12-13T06:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 65
+        },
+        "fog_score": 6.5
+      },
+      {
+        "time": "2026-12-13T07:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-13T08:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-13T09:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-13T10:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -1072,16 +1096,12 @@
         "label": "Golden Hour",
         "start": "7:57 AM",
         "end": "8:57 AM",
-        "avg_fog_score": 8.1
+        "avg_fog_score": null
       }
     ],
-    "recommended_shoot_time": {
-      "time": "7:57 AM",
-      "phase": "Golden Hour",
-      "fog_score": 8.1
-    },
+    "recommended_shoot_time": null,
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:16.609977+00:00"
+    "updated_at": "2026-12-12T23:42:35.868558+00:00"
   },
   "paris": {
     "sunrise": "8:35 AM",
@@ -1095,7 +1115,7 @@
     "astronomical_twilight_end": "5:31 PM",
     "day_length": 29899,
     "sunrise_score": 3,
-    "sunset_score": 4,
+    "sunset_score": 3,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -1104,87 +1124,55 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 30
+          "total": 100
         },
-        "fog_score": 3.0
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 39
+          "total": 100
         },
-        "fog_score": 3.9
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-13T02:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 35
+          "total": 100
         },
-        "fog_score": 3.5
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T09:00:00",
+        "time": "2026-12-13T03:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 48
+          "total": 100
         },
-        "fog_score": 4.8
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T10:00:00",
+        "time": "2026-12-13T04:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 56
+          "total": 100
         },
-        "fog_score": 5.6
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T11:00:00",
+        "time": "2026-12-13T05:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 68
+          "total": 100
         },
-        "fog_score": 6.8
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T12:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 70
-        },
-        "fog_score": 7.0
-      },
-      {
-        "time": "2026-12-12T13:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 79
-        },
-        "fog_score": 7.9
-      },
-      {
-        "time": "2026-12-12T14:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 72
-        },
-        "fog_score": 7.2
-      },
-      {
-        "time": "2026-12-12T15:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 98
-        },
-        "fog_score": 9.8
-      },
-      {
-        "time": "2026-12-12T16:00:00",
+        "time": "2026-12-13T06:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 99
@@ -1192,12 +1180,44 @@
         "fog_score": 9.9
       },
       {
-        "time": "2026-12-12T17:00:00",
+        "time": "2026-12-13T07:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 97
+        },
+        "fog_score": 9.7
+      },
+      {
+        "time": "2026-12-13T08:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
         },
         "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-13T09:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 99
+        },
+        "fog_score": 9.9
+      },
+      {
+        "time": "2026-12-13T10:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 90
+        },
+        "fog_score": 9.0
+      },
+      {
+        "time": "2026-12-13T11:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 86
+        },
+        "fog_score": 8.6
       }
     ],
     "twilight_phases": [
@@ -1205,22 +1225,18 @@
         "label": "Civil Twilight",
         "start": "7:57 AM",
         "end": "8:35 AM",
-        "avg_fog_score": 3.9
+        "avg_fog_score": null
       },
       {
         "label": "Golden Hour",
         "start": "8:35 AM",
         "end": "9:35 AM",
-        "avg_fog_score": 3.5
+        "avg_fog_score": null
       }
     ],
-    "recommended_shoot_time": {
-      "time": "8:35 AM",
-      "phase": "Golden Hour",
-      "fog_score": 3.5
-    },
-    "summary_text": "Best time to shoot: 8:35 AM \u2014 low fog (3.5) during Golden Hour.",
-    "updated_at": "2026-12-12T05:11:17.801199+00:00"
+    "recommended_shoot_time": null,
+    "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
+    "updated_at": "2026-12-12T23:42:37.070640+00:00"
   },
   "lake-como": {
     "sunrise": "7:55 AM",
@@ -1233,8 +1249,8 @@
     "astronomical_twilight_begin": "7:20 AM",
     "astronomical_twilight_end": "5:12 PM",
     "day_length": 31293,
-    "sunrise_score": 4,
-    "sunset_score": 7,
+    "sunrise_score": 5,
+    "sunset_score": 8,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -1243,100 +1259,100 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 61
+          "total": 63
         },
-        "fog_score": 6.1
+        "fog_score": 6.3
       },
       {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 51
+          "total": 50
         },
-        "fog_score": 5.1
+        "fog_score": 5.0
       },
       {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 62
+          "total": 45
         },
-        "fog_score": 6.2
+        "fog_score": 4.5
       },
       {
-        "time": "2026-12-12T03:00:00",
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 4
+          "total": 30
         },
-        "fog_score": 0.4
+        "fog_score": 3.0
       },
       {
-        "time": "2026-12-12T04:00:00",
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 5
+          "total": 58
         },
-        "fog_score": 0.5
+        "fog_score": 5.8
       },
       {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 8
+          "total": 100
         },
-        "fog_score": 0.8
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 3
+          "total": 100
         },
-        "fog_score": 0.3
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 3
+          "total": 92
         },
-        "fog_score": 0.3
+        "fog_score": 9.2
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-13T02:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 1
+          "total": 97
         },
-        "fog_score": 0.1
+        "fog_score": 9.7
       },
       {
-        "time": "2026-12-12T09:00:00",
+        "time": "2026-12-13T03:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 91
         },
-        "fog_score": 0.0
+        "fog_score": 9.1
       },
       {
-        "time": "2026-12-12T10:00:00",
+        "time": "2026-12-13T04:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 84
         },
-        "fog_score": 0.0
+        "fog_score": 8.4
       },
       {
-        "time": "2026-12-12T11:00:00",
+        "time": "2026-12-13T05:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 57
         },
-        "fog_score": 0.0
+        "fog_score": 5.7
       }
     ],
     "twilight_phases": [
@@ -1350,16 +1366,12 @@
         "label": "Golden Hour",
         "start": "7:55 AM",
         "end": "8:55 AM",
-        "avg_fog_score": 0.3
+        "avg_fog_score": null
       }
     ],
-    "recommended_shoot_time": {
-      "time": "7:55 AM",
-      "phase": "Golden Hour",
-      "fog_score": 0.3
-    },
-    "summary_text": "Best time to shoot: 7:55 AM \u2014 low fog (0.3) during Golden Hour.",
-    "updated_at": "2026-12-12T05:11:18.555263+00:00"
+    "recommended_shoot_time": null,
+    "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
+    "updated_at": "2026-12-12T23:42:37.466677+00:00"
   },
   "milan": {
     "sunrise": "7:54 AM",
@@ -1373,7 +1385,7 @@
     "astronomical_twilight_end": "5:14 PM",
     "day_length": 31531,
     "sunrise_score": 0,
-    "sunset_score": 3,
+    "sunset_score": 2,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -1382,23 +1394,55 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 84
+          "total": 33
         },
-        "fog_score": 8.4
+        "fog_score": 3.3
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 80
+          "total": 42
         },
-        "fog_score": 8.0
+        "fog_score": 4.2
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-13T02:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 49
+        },
+        "fog_score": 4.9
+      },
+      {
+        "time": "2026-12-13T03:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 37
+        },
+        "fog_score": 3.7
+      },
+      {
+        "time": "2026-12-13T04:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 64
+        },
+        "fog_score": 6.4
+      },
+      {
+        "time": "2026-12-13T05:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 92
+        },
+        "fog_score": 9.2
+      },
+      {
+        "time": "2026-12-13T06:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 82
@@ -1406,76 +1450,44 @@
         "fog_score": 8.2
       },
       {
-        "time": "2026-12-12T09:00:00",
+        "time": "2026-12-13T07:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 80
+          "total": 91
         },
-        "fog_score": 8.0
+        "fog_score": 9.1
       },
       {
-        "time": "2026-12-12T10:00:00",
+        "time": "2026-12-13T08:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 45
+          "total": 98
         },
-        "fog_score": 4.5
+        "fog_score": 9.8
       },
       {
-        "time": "2026-12-12T11:00:00",
+        "time": "2026-12-13T09:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 94
         },
-        "fog_score": 0.0
+        "fog_score": 9.4
       },
       {
-        "time": "2026-12-12T12:00:00",
+        "time": "2026-12-13T10:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 99
         },
-        "fog_score": 0.0
+        "fog_score": 9.9
       },
       {
-        "time": "2026-12-12T13:00:00",
+        "time": "2026-12-13T11:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 87
         },
-        "fog_score": 0.0
-      },
-      {
-        "time": "2026-12-12T14:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 0.0
-        },
-        "fog_score": 0.0
-      },
-      {
-        "time": "2026-12-12T15:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 0.0
-        },
-        "fog_score": 0.0
-      },
-      {
-        "time": "2026-12-12T16:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 0.0
-        },
-        "fog_score": 0.0
-      },
-      {
-        "time": "2026-12-12T17:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 0.0
-        },
-        "fog_score": 0.0
+        "fog_score": 8.7
       }
     ],
     "twilight_phases": [
@@ -1489,16 +1501,12 @@
         "label": "Golden Hour",
         "start": "7:54 AM",
         "end": "8:54 AM",
-        "avg_fog_score": 8.0
+        "avg_fog_score": null
       }
     ],
-    "recommended_shoot_time": {
-      "time": "7:54 AM",
-      "phase": "Golden Hour",
-      "fog_score": 8.0
-    },
+    "recommended_shoot_time": null,
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:19.755011+00:00"
+    "updated_at": "2026-12-12T23:42:38.671869+00:00"
   },
   "rome": {
     "sunrise": "7:28 AM",
@@ -1512,7 +1520,7 @@
     "astronomical_twilight_end": "5:10 PM",
     "day_length": 33009,
     "sunrise_score": 3,
-    "sunset_score": 5,
+    "sunset_score": 4,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -1521,7 +1529,47 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-13T00:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 1
+        },
+        "fog_score": 0.1
+      },
+      {
+        "time": "2026-12-13T01:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 1
+        },
+        "fog_score": 0.1
+      },
+      {
+        "time": "2026-12-13T02:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 1
+        },
+        "fog_score": 0.1
+      },
+      {
+        "time": "2026-12-13T03:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 1
+        },
+        "fog_score": 0.1
+      },
+      {
+        "time": "2026-12-13T04:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 19
+        },
+        "fog_score": 1.9
+      },
+      {
+        "time": "2026-12-13T05:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 22
@@ -1529,92 +1577,52 @@
         "fog_score": 2.2
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-13T06:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 17
         },
-        "fog_score": 0.0
+        "fog_score": 1.7
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-13T07:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 11
         },
-        "fog_score": 0.0
+        "fog_score": 1.1
       },
       {
-        "time": "2026-12-12T09:00:00",
+        "time": "2026-12-13T08:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 85
         },
-        "fog_score": 0.0
+        "fog_score": 8.5
       },
       {
-        "time": "2026-12-12T10:00:00",
+        "time": "2026-12-13T09:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 70
         },
-        "fog_score": 0.0
+        "fog_score": 7.0
       },
       {
-        "time": "2026-12-12T11:00:00",
+        "time": "2026-12-13T10:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 95
         },
-        "fog_score": 0.0
+        "fog_score": 9.5
       },
       {
-        "time": "2026-12-12T12:00:00",
+        "time": "2026-12-13T11:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 91
         },
-        "fog_score": 0.0
-      },
-      {
-        "time": "2026-12-12T13:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 44
-        },
-        "fog_score": 4.4
-      },
-      {
-        "time": "2026-12-12T14:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 45
-        },
-        "fog_score": 4.5
-      },
-      {
-        "time": "2026-12-12T15:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 40
-        },
-        "fog_score": 4.0
-      },
-      {
-        "time": "2026-12-12T16:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 10
-        },
-        "fog_score": 1.0
-      },
-      {
-        "time": "2026-12-12T17:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 13
-        },
-        "fog_score": 1.3
+        "fog_score": 9.1
       }
     ],
     "twilight_phases": [
@@ -1622,22 +1630,18 @@
         "label": "Civil Twilight",
         "start": "6:56 AM",
         "end": "7:28 AM",
-        "avg_fog_score": 2.2
+        "avg_fog_score": null
       },
       {
         "label": "Golden Hour",
         "start": "7:28 AM",
         "end": "8:28 AM",
-        "avg_fog_score": 0.0
+        "avg_fog_score": null
       }
     ],
-    "recommended_shoot_time": {
-      "time": "7:28 AM",
-      "phase": "Golden Hour",
-      "fog_score": 0.0
-    },
-    "summary_text": "Best time to shoot: 7:28 AM \u2014 low fog (0.0) during Golden Hour.",
-    "updated_at": "2026-12-12T05:11:20.956615+00:00"
+    "recommended_shoot_time": null,
+    "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
+    "updated_at": "2026-12-12T23:42:39.056961+00:00"
   },
   "new-york-city": {
     "sunrise": "7:11 AM",
@@ -1651,7 +1655,7 @@
     "astronomical_twilight_end": "4:59 PM",
     "day_length": 33451,
     "sunrise_score": 4,
-    "sunset_score": 6,
+    "sunset_score": 8,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -1660,100 +1664,100 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 17
+          "total": 64
         },
-        "fog_score": 1.7
+        "fog_score": 6.4
       },
       {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 34
+          "total": 57
         },
-        "fog_score": 3.4
+        "fog_score": 5.7
       },
       {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 48
+          "total": 76
         },
-        "fog_score": 4.8
+        "fog_score": 7.6
       },
       {
-        "time": "2026-12-12T03:00:00",
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 5
+          "total": 69
         },
-        "fog_score": 0.5
+        "fog_score": 6.9
       },
       {
-        "time": "2026-12-12T04:00:00",
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 6
+          "total": 80
         },
-        "fog_score": 0.6
+        "fog_score": 8.0
       },
       {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 5
+          "total": 81
         },
-        "fog_score": 0.5
+        "fog_score": 8.1
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 6
+          "total": 93
         },
-        "fog_score": 0.6
+        "fog_score": 9.3
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 4
+          "total": 100
         },
-        "fog_score": 0.4
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-13T02:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 1
+          "total": 95
         },
-        "fog_score": 0.1
+        "fog_score": 9.5
       },
       {
-        "time": "2026-12-12T09:00:00",
+        "time": "2026-12-13T03:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 3
+          "total": 100
         },
-        "fog_score": 0.3
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T10:00:00",
+        "time": "2026-12-13T04:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 2
+          "total": 90
         },
-        "fog_score": 0.2
+        "fog_score": 9.0
       },
       {
-        "time": "2026-12-12T11:00:00",
+        "time": "2026-12-13T05:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 66
         },
-        "fog_score": 0.0
+        "fog_score": 6.6
       }
     ],
     "twilight_phases": [
@@ -1772,7 +1776,7 @@
     ],
     "recommended_shoot_time": null,
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:22.159465+00:00"
+    "updated_at": "2026-12-12T23:42:39.507124+00:00"
   },
   "toronto": {
     "sunrise": "7:42 AM",
@@ -1785,8 +1789,8 @@
     "astronomical_twilight_begin": "7:08 AM",
     "astronomical_twilight_end": "5:13 PM",
     "day_length": 32298,
-    "sunrise_score": 6,
-    "sunset_score": 9,
+    "sunrise_score": 3,
+    "sunset_score": 2,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -1795,31 +1799,15 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 67
+          "total": 42
         },
-        "fog_score": 6.7
+        "fog_score": 4.2
       },
       {
-        "time": "2026-12-12T01:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 65
-        },
-        "fog_score": 6.5
-      },
-      {
-        "time": "2026-12-12T02:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 63
-        },
-        "fog_score": 6.3
-      },
-      {
-        "time": "2026-12-12T03:00:00",
+        "time": "2026-12-12T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 29
@@ -1827,68 +1815,84 @@
         "fog_score": 2.9
       },
       {
-        "time": "2026-12-12T04:00:00",
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 18
+          "total": 22
         },
-        "fog_score": 1.8
+        "fog_score": 2.2
       },
       {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 27
+          "total": 37
         },
-        "fog_score": 2.7
+        "fog_score": 3.7
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 21
+          "total": 100
         },
-        "fog_score": 2.1
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 7
+          "total": 99
         },
-        "fog_score": 0.7
+        "fog_score": 9.9
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 4
+          "total": 100
         },
-        "fog_score": 0.4
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T09:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 4
+          "total": 99
         },
-        "fog_score": 0.4
+        "fog_score": 9.9
       },
       {
-        "time": "2026-12-12T10:00:00",
+        "time": "2026-12-13T02:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 9
+          "total": 99
         },
-        "fog_score": 0.9
+        "fog_score": 9.9
       },
       {
-        "time": "2026-12-12T11:00:00",
+        "time": "2026-12-13T03:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 25
+          "total": 91
         },
-        "fog_score": 2.5
+        "fog_score": 9.1
+      },
+      {
+        "time": "2026-12-13T04:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 89
+        },
+        "fog_score": 8.9
+      },
+      {
+        "time": "2026-12-13T05:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 92
+        },
+        "fog_score": 9.2
       }
     ],
     "twilight_phases": [
@@ -1907,7 +1911,7 @@
     ],
     "recommended_shoot_time": null,
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:22.883175+00:00"
+    "updated_at": "2026-12-12T23:42:39.901625+00:00"
   },
   "chicago": {
     "sunrise": "7:09 AM",
@@ -1920,8 +1924,8 @@
     "astronomical_twilight_begin": "6:37 AM",
     "astronomical_twilight_end": "4:51 PM",
     "day_length": 33007,
-    "sunrise_score": 3,
-    "sunset_score": 3,
+    "sunrise_score": 8,
+    "sunset_score": 4,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -1930,31 +1934,7 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T23:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 3
-        },
-        "fog_score": 0.3
-      },
-      {
-        "time": "2026-12-12T00:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 6
-        },
-        "fog_score": 0.6
-      },
-      {
-        "time": "2026-12-12T01:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 46
-        },
-        "fog_score": 4.6
-      },
-      {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-12T17:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -1962,7 +1942,7 @@
         "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T03:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -1970,60 +1950,84 @@
         "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T04:00:00",
+        "time": "2026-12-12T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 76
+          "total": 98
         },
-        "fog_score": 7.6
+        "fog_score": 9.8
       },
       {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 59
+          "total": 99
         },
-        "fog_score": 5.9
+        "fog_score": 9.9
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 100
         },
-        "fog_score": 0.0
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 3
+          "total": 100
         },
-        "fog_score": 0.3
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 2
+          "total": 100
         },
-        "fog_score": 0.2
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T09:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 100
         },
-        "fog_score": 0.0
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T10:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 99
         },
-        "fog_score": 0.0
+        "fog_score": 9.9
+      },
+      {
+        "time": "2026-12-13T02:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-13T03:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-13T04:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 93
+        },
+        "fog_score": 9.3
       }
     ],
     "twilight_phases": [
@@ -2042,7 +2046,7 @@
     ],
     "recommended_shoot_time": null,
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:23.800714+00:00"
+    "updated_at": "2026-12-12T23:42:40.707025+00:00"
   },
   "montreal": {
     "sunrise": "7:25 AM",
@@ -2055,8 +2059,8 @@
     "astronomical_twilight_begin": "6:50 AM",
     "astronomical_twilight_end": "4:45 PM",
     "day_length": 31504,
-    "sunrise_score": 6,
-    "sunset_score": 6,
+    "sunrise_score": 5,
+    "sunset_score": 8,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -2065,100 +2069,100 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 95
+          "total": 23
         },
-        "fog_score": 9.5
+        "fog_score": 2.3
       },
       {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 91
+          "total": 25
         },
-        "fog_score": 9.1
+        "fog_score": 2.5
       },
       {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 74
+          "total": 23
         },
-        "fog_score": 7.4
+        "fog_score": 2.3
       },
       {
-        "time": "2026-12-12T03:00:00",
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 83
+          "total": 19
         },
-        "fog_score": 8.3
+        "fog_score": 1.9
       },
       {
-        "time": "2026-12-12T04:00:00",
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 82
+          "total": 23
         },
-        "fog_score": 8.2
+        "fog_score": 2.3
       },
       {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 94
+          "total": 77
         },
-        "fog_score": 9.4
+        "fog_score": 7.7
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 74
+          "total": 35
         },
-        "fog_score": 7.4
+        "fog_score": 3.5
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 40
+          "total": 66
         },
-        "fog_score": 4.0
+        "fog_score": 6.6
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-13T02:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 44
+          "total": 56
         },
-        "fog_score": 4.4
+        "fog_score": 5.6
       },
       {
-        "time": "2026-12-12T09:00:00",
+        "time": "2026-12-13T03:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 37
+          "total": 58
         },
-        "fog_score": 3.7
+        "fog_score": 5.8
       },
       {
-        "time": "2026-12-12T10:00:00",
+        "time": "2026-12-13T04:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 36
+          "total": 92
         },
-        "fog_score": 3.6
+        "fog_score": 9.2
       },
       {
-        "time": "2026-12-12T11:00:00",
+        "time": "2026-12-13T05:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 82
+          "total": 100
         },
-        "fog_score": 8.2
+        "fog_score": 10.0
       }
     ],
     "twilight_phases": [
@@ -2177,7 +2181,7 @@
     ],
     "recommended_shoot_time": null,
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:24.529039+00:00"
+    "updated_at": "2026-12-12T23:42:41.106624+00:00"
   },
   "vancouver": {
     "sunrise": "8:59 AM",
@@ -2190,8 +2194,8 @@
     "astronomical_twilight_begin": "8:20 AM",
     "astronomical_twilight_end": "5:51 PM",
     "day_length": 29656,
-    "sunrise_score": 8,
-    "sunset_score": 8,
+    "sunrise_score": 9,
+    "sunset_score": 3,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -2200,71 +2204,7 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T21:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 52
-        },
-        "fog_score": 5.2
-      },
-      {
-        "time": "2026-12-11T22:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 50
-        },
-        "fog_score": 5.0
-      },
-      {
-        "time": "2026-12-11T23:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 47
-        },
-        "fog_score": 4.7
-      },
-      {
-        "time": "2026-12-12T00:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 57
-        },
-        "fog_score": 5.7
-      },
-      {
-        "time": "2026-12-12T01:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 76
-        },
-        "fog_score": 7.6
-      },
-      {
-        "time": "2026-12-12T02:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 81
-        },
-        "fog_score": 8.1
-      },
-      {
-        "time": "2026-12-12T03:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 89
-        },
-        "fog_score": 8.9
-      },
-      {
-        "time": "2026-12-12T04:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 91
-        },
-        "fog_score": 9.1
-      },
-      {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-12T15:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 85
@@ -2272,15 +2212,31 @@
         "fog_score": 8.5
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-12T16:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 87
+          "total": 88
         },
-        "fog_score": 8.7
+        "fog_score": 8.8
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-12T17:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 91
+        },
+        "fog_score": 9.1
+      },
+      {
+        "time": "2026-12-12T18:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 93
+        },
+        "fog_score": 9.3
+      },
+      {
+        "time": "2026-12-12T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -2288,7 +2244,55 @@
         "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-12T20:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-12T21:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-12T22:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-12T23:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-13T00:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-13T01:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-13T02:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -2307,12 +2311,16 @@
         "label": "Golden Hour",
         "start": "8:59 AM",
         "end": "9:59 AM",
-        "avg_fog_score": null
+        "avg_fog_score": 8.8
       }
     ],
-    "recommended_shoot_time": null,
+    "recommended_shoot_time": {
+      "time": "8:59 AM",
+      "phase": "Golden Hour",
+      "fog_score": 8.8
+    },
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:25.731501+00:00"
+    "updated_at": "2026-12-12T23:42:41.483012+00:00"
   },
   "victoria": {
     "sunrise": "8:56 AM",
@@ -2325,8 +2333,8 @@
     "astronomical_twilight_begin": "8:19 AM",
     "astronomical_twilight_end": "5:55 PM",
     "day_length": 30101,
-    "sunrise_score": 8,
-    "sunset_score": 4,
+    "sunrise_score": 9,
+    "sunset_score": 3,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -2335,87 +2343,39 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T21:00:00",
+        "time": "2026-12-12T15:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 51
+          "total": 92
         },
-        "fog_score": 5.1
+        "fog_score": 9.2
       },
       {
-        "time": "2026-12-11T22:00:00",
+        "time": "2026-12-12T16:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 48
+          "total": 94
         },
-        "fog_score": 4.8
+        "fog_score": 9.4
       },
       {
-        "time": "2026-12-11T23:00:00",
+        "time": "2026-12-12T17:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 48
+          "total": 95
         },
-        "fog_score": 4.8
+        "fog_score": 9.5
       },
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 45
+          "total": 96
         },
-        "fog_score": 4.5
+        "fog_score": 9.6
       },
       {
-        "time": "2026-12-12T01:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 56
-        },
-        "fog_score": 5.6
-      },
-      {
-        "time": "2026-12-12T02:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 67
-        },
-        "fog_score": 6.7
-      },
-      {
-        "time": "2026-12-12T03:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 75
-        },
-        "fog_score": 7.5
-      },
-      {
-        "time": "2026-12-12T04:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 82
-        },
-        "fog_score": 8.2
-      },
-      {
-        "time": "2026-12-12T05:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 72
-        },
-        "fog_score": 7.2
-      },
-      {
-        "time": "2026-12-12T06:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 86
-        },
-        "fog_score": 8.6
-      },
-      {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-12T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -2423,12 +2383,60 @@
         "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 99
+          "total": 100
         },
-        "fog_score": 9.9
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-12T21:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-12T22:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-12T23:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-13T00:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-13T01:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-13T02:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
       }
     ],
     "twilight_phases": [
@@ -2442,12 +2450,16 @@
         "label": "Golden Hour",
         "start": "8:56 AM",
         "end": "9:56 AM",
-        "avg_fog_score": null
+        "avg_fog_score": 9.4
       }
     ],
-    "recommended_shoot_time": null,
+    "recommended_shoot_time": {
+      "time": "8:56 AM",
+      "phase": "Golden Hour",
+      "fog_score": 9.4
+    },
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:26.684811+00:00"
+    "updated_at": "2026-12-12T23:42:42.691878+00:00"
   },
   "calgary": {
     "sunrise": "9:31 AM",
@@ -2460,8 +2472,8 @@
     "astronomical_twilight_begin": "8:50 AM",
     "astronomical_twilight_end": "6:09 PM",
     "day_length": 28675,
-    "sunrise_score": 3,
-    "sunset_score": 3,
+    "sunrise_score": 7,
+    "sunset_score": 6,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -2470,31 +2482,63 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T22:00:00",
+        "time": "2026-12-12T16:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 75
+          "total": 16
         },
-        "fog_score": 7.5
+        "fog_score": 1.6
       },
       {
-        "time": "2026-12-11T23:00:00",
+        "time": "2026-12-12T17:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 83
+          "total": 12
         },
-        "fog_score": 8.3
+        "fog_score": 1.2
       },
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 87
+          "total": 9
         },
-        "fog_score": 8.7
+        "fog_score": 0.9
       },
       {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T19:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 7
+        },
+        "fog_score": 0.7
+      },
+      {
+        "time": "2026-12-12T20:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 0.0
+        },
+        "fog_score": 0.0
+      },
+      {
+        "time": "2026-12-12T21:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 60
+        },
+        "fog_score": 6.0
+      },
+      {
+        "time": "2026-12-12T22:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 58
+        },
+        "fog_score": 5.8
+      },
+      {
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -2502,7 +2546,7 @@
         "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -2510,7 +2554,7 @@
         "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T03:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -2518,52 +2562,20 @@
         "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T04:00:00",
+        "time": "2026-12-13T02:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 68
+          "total": 100
         },
-        "fog_score": 6.8
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-13T03:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 13
+          "total": 100
         },
-        "fog_score": 1.3
-      },
-      {
-        "time": "2026-12-12T06:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 21
-        },
-        "fog_score": 2.1
-      },
-      {
-        "time": "2026-12-12T07:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 35
-        },
-        "fog_score": 3.5
-      },
-      {
-        "time": "2026-12-12T08:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 20
-        },
-        "fog_score": 2.0
-      },
-      {
-        "time": "2026-12-12T09:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 3
-        },
-        "fog_score": 0.3
+        "fog_score": 10.0
       }
     ],
     "twilight_phases": [
@@ -2577,12 +2589,16 @@
         "label": "Golden Hour",
         "start": "9:31 AM",
         "end": "10:31 AM",
-        "avg_fog_score": null
+        "avg_fog_score": 1.6
       }
     ],
-    "recommended_shoot_time": null,
-    "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:27.504148+00:00"
+    "recommended_shoot_time": {
+      "time": "9:31 AM",
+      "phase": "Golden Hour",
+      "fog_score": 1.6
+    },
+    "summary_text": "Best time to shoot: 9:31 AM \u2014 low fog (1.6) during Golden Hour.",
+    "updated_at": "2026-12-12T23:42:43.892707+00:00"
   },
   "banff": {
     "sunrise": "9:37 AM",
@@ -2595,7 +2611,7 @@
     "astronomical_twilight_begin": "8:57 AM",
     "astronomical_twilight_end": "6:14 PM",
     "day_length": 28597,
-    "sunrise_score": 1,
+    "sunrise_score": 5,
     "sunset_score": 5,
     "moon_phase": {
       "value": 2.99,
@@ -2605,23 +2621,47 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T22:00:00",
+        "time": "2026-12-12T16:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 44
+          "total": 1
         },
-        "fog_score": 4.4
+        "fog_score": 0.1
       },
       {
-        "time": "2026-12-11T23:00:00",
+        "time": "2026-12-12T17:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 71
+          "total": 2
         },
-        "fog_score": 7.1
+        "fog_score": 0.2
       },
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T18:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 2
+        },
+        "fog_score": 0.2
+      },
+      {
+        "time": "2026-12-12T19:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 2
+        },
+        "fog_score": 0.2
+      },
+      {
+        "time": "2026-12-12T20:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 93
+        },
+        "fog_score": 9.3
+      },
+      {
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -2629,7 +2669,7 @@
         "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -2637,68 +2677,44 @@
         "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 96
+          "total": 100
         },
-        "fog_score": 9.6
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T03:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 89
+          "total": 100
         },
-        "fog_score": 8.9
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T04:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 79
+          "total": 98
         },
-        "fog_score": 7.9
+        "fog_score": 9.8
       },
       {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-13T02:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 77
+          "total": 100
         },
-        "fog_score": 7.7
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-13T03:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 66
+          "total": 100
         },
-        "fog_score": 6.6
-      },
-      {
-        "time": "2026-12-12T07:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 72
-        },
-        "fog_score": 7.2
-      },
-      {
-        "time": "2026-12-12T08:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 54
-        },
-        "fog_score": 5.4
-      },
-      {
-        "time": "2026-12-12T09:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 67
-        },
-        "fog_score": 6.7
+        "fog_score": 10.0
       }
     ],
     "twilight_phases": [
@@ -2712,12 +2728,16 @@
         "label": "Golden Hour",
         "start": "9:37 AM",
         "end": "10:37 AM",
-        "avg_fog_score": null
+        "avg_fog_score": 0.1
       }
     ],
-    "recommended_shoot_time": null,
-    "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:28.229043+00:00"
+    "recommended_shoot_time": {
+      "time": "9:37 AM",
+      "phase": "Golden Hour",
+      "fog_score": 0.1
+    },
+    "summary_text": "Best time to shoot: 9:37 AM \u2014 low fog (0.1) during Golden Hour.",
+    "updated_at": "2026-12-12T23:42:44.311119+00:00"
   },
   "miami": {
     "sunrise": "6:58 AM",
@@ -2730,8 +2750,8 @@
     "astronomical_twilight_begin": "6:32 AM",
     "astronomical_twilight_end": "5:56 PM",
     "day_length": 37973,
-    "sunrise_score": 9,
-    "sunset_score": 9,
+    "sunrise_score": 2,
+    "sunset_score": 1,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -2740,7 +2760,23 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T18:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 45
+        },
+        "fog_score": 4.5
+      },
+      {
+        "time": "2026-12-12T19:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 46
+        },
+        "fog_score": 4.6
+      },
+      {
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 69
@@ -2748,92 +2784,76 @@
         "fog_score": 6.9
       },
       {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 32
+          "total": 78
         },
-        "fog_score": 3.2
+        "fog_score": 7.8
       },
       {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 32
+          "total": 98
         },
-        "fog_score": 3.2
+        "fog_score": 9.8
       },
       {
-        "time": "2026-12-12T03:00:00",
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 77
+          "total": 99
         },
-        "fog_score": 7.7
+        "fog_score": 9.9
       },
       {
-        "time": "2026-12-12T04:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 39
+          "total": 96
         },
-        "fog_score": 3.9
+        "fog_score": 9.6
       },
       {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 38
+          "total": 95
         },
-        "fog_score": 3.8
+        "fog_score": 9.5
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-13T02:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 22
+          "total": 96
         },
-        "fog_score": 2.2
+        "fog_score": 9.6
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-13T03:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 24
+          "total": 100
         },
-        "fog_score": 2.4
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-13T04:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 42
+          "total": 99
         },
-        "fog_score": 4.2
+        "fog_score": 9.9
       },
       {
-        "time": "2026-12-12T09:00:00",
+        "time": "2026-12-13T05:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 21
+          "total": 87
         },
-        "fog_score": 2.1
-      },
-      {
-        "time": "2026-12-12T10:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 32
-        },
-        "fog_score": 3.2
-      },
-      {
-        "time": "2026-12-12T11:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 33
-        },
-        "fog_score": 3.3
+        "fog_score": 8.7
       }
     ],
     "twilight_phases": [
@@ -2852,7 +2872,7 @@
     ],
     "recommended_shoot_time": null,
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:28.958042+00:00"
+    "updated_at": "2026-12-12T23:42:45.510734+00:00"
   },
   "orlando": {
     "sunrise": "7:08 AM",
@@ -2865,8 +2885,8 @@
     "astronomical_twilight_begin": "6:42 AM",
     "astronomical_twilight_end": "5:56 PM",
     "day_length": 37251,
-    "sunrise_score": 1,
-    "sunset_score": 4,
+    "sunrise_score": 3,
+    "sunset_score": 3,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -2875,100 +2895,100 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 33
         },
-        "fog_score": 0.0
+        "fog_score": 3.3
       },
       {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 51
         },
-        "fog_score": 0.0
+        "fog_score": 5.1
       },
       {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 62
         },
-        "fog_score": 0.0
+        "fog_score": 6.2
       },
       {
-        "time": "2026-12-12T03:00:00",
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 70
         },
-        "fog_score": 0.0
+        "fog_score": 7.0
       },
       {
-        "time": "2026-12-12T04:00:00",
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 97
         },
-        "fog_score": 0.0
+        "fog_score": 9.7
       },
       {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 99
         },
-        "fog_score": 0.0
+        "fog_score": 9.9
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 99
         },
-        "fog_score": 0.0
+        "fog_score": 9.9
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 43
         },
-        "fog_score": 0.0
+        "fog_score": 4.3
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-13T02:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 1
+          "total": 89
         },
-        "fog_score": 0.1
+        "fog_score": 8.9
       },
       {
-        "time": "2026-12-12T09:00:00",
+        "time": "2026-12-13T03:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 1
+          "total": 100
         },
-        "fog_score": 0.1
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T10:00:00",
+        "time": "2026-12-13T04:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 1
+          "total": 88
         },
-        "fog_score": 0.1
+        "fog_score": 8.8
       },
       {
-        "time": "2026-12-12T11:00:00",
+        "time": "2026-12-13T05:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 6
+          "total": 86
         },
-        "fog_score": 0.6
+        "fog_score": 8.6
       }
     ],
     "twilight_phases": [
@@ -2987,7 +3007,7 @@
     ],
     "recommended_shoot_time": null,
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:29.769839+00:00"
+    "updated_at": "2026-12-12T23:42:45.892644+00:00"
   },
   "atlanta": {
     "sunrise": "7:33 AM",
@@ -3010,100 +3030,100 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 60
         },
-        "fog_score": 0.0
+        "fog_score": 6.0
       },
       {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 69
         },
-        "fog_score": 0.0
+        "fog_score": 6.9
       },
       {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 76
         },
-        "fog_score": 0.0
+        "fog_score": 7.6
       },
       {
-        "time": "2026-12-12T03:00:00",
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 81
         },
-        "fog_score": 0.0
+        "fog_score": 8.1
       },
       {
-        "time": "2026-12-12T04:00:00",
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 100
         },
-        "fog_score": 0.0
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 22
+          "total": 100
         },
-        "fog_score": 2.2
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 22
+          "total": 100
         },
-        "fog_score": 2.2
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 25
+          "total": 100
         },
-        "fog_score": 2.5
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-13T02:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 20
+          "total": 100
         },
-        "fog_score": 2.0
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T09:00:00",
+        "time": "2026-12-13T03:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 30
+          "total": 100
         },
-        "fog_score": 3.0
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T10:00:00",
+        "time": "2026-12-13T04:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 97
+          "total": 100
         },
-        "fog_score": 9.7
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T11:00:00",
+        "time": "2026-12-13T05:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 98
+          "total": 100
         },
-        "fog_score": 9.8
+        "fog_score": 10.0
       }
     ],
     "twilight_phases": [
@@ -3122,7 +3142,7 @@
     ],
     "recommended_shoot_time": null,
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:30.967056+00:00"
+    "updated_at": "2026-12-12T23:42:46.712484+00:00"
   },
   "washington-dc": {
     "sunrise": "7:17 AM",
@@ -3136,7 +3156,7 @@
     "astronomical_twilight_end": "5:16 PM",
     "day_length": 34102,
     "sunrise_score": 3,
-    "sunset_score": 5,
+    "sunset_score": 6,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -3160,7 +3180,7 @@
     ],
     "recommended_shoot_time": null,
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:31.628731+00:00"
+    "updated_at": "2026-12-12T23:42:47.898366+00:00"
   },
   "philadelphia": {
     "sunrise": "7:13 AM",
@@ -3174,7 +3194,7 @@
     "astronomical_twilight_end": "5:06 PM",
     "day_length": 33730,
     "sunrise_score": 3,
-    "sunset_score": 8,
+    "sunset_score": 7,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -3183,100 +3203,100 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 32
+          "total": 38
         },
-        "fog_score": 3.2
+        "fog_score": 3.8
       },
       {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T19:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 30
+        },
+        "fog_score": 3.0
+      },
+      {
+        "time": "2026-12-12T20:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 24
+        },
+        "fog_score": 2.4
+      },
+      {
+        "time": "2026-12-12T21:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 56
+        },
+        "fog_score": 5.6
+      },
+      {
+        "time": "2026-12-12T22:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-12T23:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-13T00:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 93
+        },
+        "fog_score": 9.3
+      },
+      {
+        "time": "2026-12-13T01:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 78
+        },
+        "fog_score": 7.8
+      },
+      {
+        "time": "2026-12-13T02:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 69
+        },
+        "fog_score": 6.9
+      },
+      {
+        "time": "2026-12-13T03:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 64
+        },
+        "fog_score": 6.4
+      },
+      {
+        "time": "2026-12-13T04:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 64
+        },
+        "fog_score": 6.4
+      },
+      {
+        "time": "2026-12-13T05:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 25
         },
         "fog_score": 2.5
-      },
-      {
-        "time": "2026-12-12T02:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 20
-        },
-        "fog_score": 2.0
-      },
-      {
-        "time": "2026-12-12T03:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 4
-        },
-        "fog_score": 0.4
-      },
-      {
-        "time": "2026-12-12T04:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 4
-        },
-        "fog_score": 0.4
-      },
-      {
-        "time": "2026-12-12T05:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 3
-        },
-        "fog_score": 0.3
-      },
-      {
-        "time": "2026-12-12T06:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 0.0
-        },
-        "fog_score": 0.0
-      },
-      {
-        "time": "2026-12-12T07:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 0.0
-        },
-        "fog_score": 0.0
-      },
-      {
-        "time": "2026-12-12T08:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 0.0
-        },
-        "fog_score": 0.0
-      },
-      {
-        "time": "2026-12-12T09:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 0.0
-        },
-        "fog_score": 0.0
-      },
-      {
-        "time": "2026-12-12T10:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 1
-        },
-        "fog_score": 0.1
-      },
-      {
-        "time": "2026-12-12T11:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 3
-        },
-        "fog_score": 0.3
       }
     ],
     "twilight_phases": [
@@ -3295,7 +3315,7 @@
     ],
     "recommended_shoot_time": null,
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:32.862559+00:00"
+    "updated_at": "2026-12-12T23:42:49.113758+00:00"
   },
   "boston": {
     "sunrise": "7:04 AM",
@@ -3308,8 +3328,8 @@
     "astronomical_twilight_begin": "6:31 AM",
     "astronomical_twilight_end": "4:43 PM",
     "day_length": 32821,
-    "sunrise_score": 5,
-    "sunset_score": 7,
+    "sunrise_score": 4,
+    "sunset_score": 8,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -3318,87 +3338,39 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 27
+          "total": 49
         },
-        "fog_score": 2.7
+        "fog_score": 4.9
       },
       {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 31
+          "total": 38
         },
-        "fog_score": 3.1
+        "fog_score": 3.8
       },
       {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 39
+          "total": 28
         },
-        "fog_score": 3.9
+        "fog_score": 2.8
       },
       {
-        "time": "2026-12-12T03:00:00",
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 61
+          "total": 22
         },
-        "fog_score": 6.1
+        "fog_score": 2.2
       },
       {
-        "time": "2026-12-12T04:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 34
-        },
-        "fog_score": 3.4
-      },
-      {
-        "time": "2026-12-12T05:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 2
-        },
-        "fog_score": 0.2
-      },
-      {
-        "time": "2026-12-12T06:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 8
-        },
-        "fog_score": 0.8
-      },
-      {
-        "time": "2026-12-12T07:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 0.0
-        },
-        "fog_score": 0.0
-      },
-      {
-        "time": "2026-12-12T08:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 2
-        },
-        "fog_score": 0.2
-      },
-      {
-        "time": "2026-12-12T09:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 2
-        },
-        "fog_score": 0.2
-      },
-      {
-        "time": "2026-12-12T10:00:00",
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 3
@@ -3406,12 +3378,60 @@
         "fog_score": 0.3
       },
       {
-        "time": "2026-12-12T11:00:00",
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 13
+          "total": 0.0
         },
-        "fog_score": 1.3
+        "fog_score": 0.0
+      },
+      {
+        "time": "2026-12-13T00:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 3
+        },
+        "fog_score": 0.3
+      },
+      {
+        "time": "2026-12-13T01:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 3
+        },
+        "fog_score": 0.3
+      },
+      {
+        "time": "2026-12-13T02:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 34
+        },
+        "fog_score": 3.4
+      },
+      {
+        "time": "2026-12-13T03:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 19
+        },
+        "fog_score": 1.9
+      },
+      {
+        "time": "2026-12-13T04:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 72
+        },
+        "fog_score": 7.2
+      },
+      {
+        "time": "2026-12-13T05:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 88
+        },
+        "fog_score": 8.8
       }
     ],
     "twilight_phases": [
@@ -3430,7 +3450,7 @@
     ],
     "recommended_shoot_time": null,
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:34.047424+00:00"
+    "updated_at": "2026-12-12T23:42:49.492256+00:00"
   },
   "seattle": {
     "sunrise": "7:48 AM",
@@ -3443,8 +3463,8 @@
     "astronomical_twilight_begin": "7:12 AM",
     "astronomical_twilight_end": "4:53 PM",
     "day_length": 30513,
-    "sunrise_score": 3,
-    "sunset_score": 3,
+    "sunrise_score": 7,
+    "sunset_score": 6,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -3453,95 +3473,95 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T21:00:00",
+        "time": "2026-12-12T15:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 70
+          "total": 65
         },
-        "fog_score": 7.0
+        "fog_score": 6.5
       },
       {
-        "time": "2026-12-11T22:00:00",
+        "time": "2026-12-12T16:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 61
+          "total": 73
         },
-        "fog_score": 6.1
+        "fog_score": 7.3
       },
       {
-        "time": "2026-12-11T23:00:00",
+        "time": "2026-12-12T17:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 62
+          "total": 79
         },
-        "fog_score": 6.2
+        "fog_score": 7.9
       },
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 72
+          "total": 84
         },
-        "fog_score": 7.2
+        "fog_score": 8.4
       },
       {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 59
+          "total": 100
         },
-        "fog_score": 5.9
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 66
+          "total": 100
         },
-        "fog_score": 6.6
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T03:00:00",
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 76
+          "total": 100
         },
-        "fog_score": 7.6
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T04:00:00",
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 88
+          "total": 100
         },
-        "fog_score": 8.8
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 90
+          "total": 100
         },
-        "fog_score": 9.0
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 80
+          "total": 100
         },
-        "fog_score": 8.0
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 98
+          "total": 100
         },
-        "fog_score": 9.8
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-13T02:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -3560,12 +3580,16 @@
         "label": "Golden Hour",
         "start": "7:48 AM",
         "end": "8:48 AM",
-        "avg_fog_score": null
+        "avg_fog_score": 7.3
       }
     ],
-    "recommended_shoot_time": null,
+    "recommended_shoot_time": {
+      "time": "7:48 AM",
+      "phase": "Golden Hour",
+      "fog_score": 7.3
+    },
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:34.804891+00:00"
+    "updated_at": "2026-12-12T23:42:50.315771+00:00"
   },
   "portland": {
     "sunrise": "7:42 AM",
@@ -3578,8 +3602,8 @@
     "astronomical_twilight_begin": "7:07 AM",
     "astronomical_twilight_end": "5:01 PM",
     "day_length": 31492,
-    "sunrise_score": 5,
-    "sunset_score": 7,
+    "sunrise_score": 2,
+    "sunset_score": 3,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -3588,23 +3612,7 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T21:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 86
-        },
-        "fog_score": 8.6
-      },
-      {
-        "time": "2026-12-11T22:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 91
-        },
-        "fog_score": 9.1
-      },
-      {
-        "time": "2026-12-11T23:00:00",
+        "time": "2026-12-12T15:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 90
@@ -3612,15 +3620,7 @@
         "fog_score": 9.0
       },
       {
-        "time": "2026-12-12T00:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 96
-        },
-        "fog_score": 9.6
-      },
-      {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T16:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 97
@@ -3628,47 +3628,15 @@
         "fog_score": 9.7
       },
       {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-12T17:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 96
+          "total": 97
         },
-        "fog_score": 9.6
+        "fog_score": 9.7
       },
       {
-        "time": "2026-12-12T03:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 96
-        },
-        "fog_score": 9.6
-      },
-      {
-        "time": "2026-12-12T04:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 96
-        },
-        "fog_score": 9.6
-      },
-      {
-        "time": "2026-12-12T05:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 94
-        },
-        "fog_score": 9.4
-      },
-      {
-        "time": "2026-12-12T06:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 100
-        },
-        "fog_score": 10.0
-      },
-      {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 98
@@ -3676,7 +3644,63 @@
         "fog_score": 9.8
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-12T19:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 99
+        },
+        "fog_score": 9.9
+      },
+      {
+        "time": "2026-12-12T20:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-12T21:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-12T22:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-12T23:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-13T00:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-13T01:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-13T02:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -3695,12 +3719,16 @@
         "label": "Golden Hour",
         "start": "7:42 AM",
         "end": "8:42 AM",
-        "avg_fog_score": null
+        "avg_fog_score": 9.7
       }
     ],
-    "recommended_shoot_time": null,
+    "recommended_shoot_time": {
+      "time": "7:42 AM",
+      "phase": "Golden Hour",
+      "fog_score": 9.7
+    },
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:35.607487+00:00"
+    "updated_at": "2026-12-12T23:42:51.522373+00:00"
   },
   "las-vegas": {
     "sunrise": "6:42 AM",
@@ -3714,7 +3742,7 @@
     "astronomical_twilight_end": "4:55 PM",
     "day_length": 35017,
     "sunrise_score": 9,
-    "sunset_score": 9,
+    "sunset_score": 2,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -3723,7 +3751,23 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T21:00:00",
+        "time": "2026-12-12T15:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 2
+        },
+        "fog_score": 0.2
+      },
+      {
+        "time": "2026-12-12T16:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 4
+        },
+        "fog_score": 0.4
+      },
+      {
+        "time": "2026-12-12T17:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 0.0
@@ -3731,92 +3775,76 @@
         "fog_score": 0.0
       },
       {
-        "time": "2026-12-11T22:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 11
+          "total": 0.0
         },
-        "fog_score": 1.1
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-11T23:00:00",
+        "time": "2026-12-12T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 58
+          "total": 0.0
         },
-        "fog_score": 5.8
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 88
+          "total": 0.0
         },
-        "fog_score": 8.8
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 100
+          "total": 0.0
         },
-        "fog_score": 10.0
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 100
+          "total": 0.0
         },
-        "fog_score": 10.0
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T03:00:00",
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 100
+          "total": 0.0
         },
-        "fog_score": 10.0
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T04:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 86
+          "total": 0.0
         },
-        "fog_score": 8.6
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 77
+          "total": 0.0
         },
-        "fog_score": 7.7
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-13T02:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 15
+          "total": 0.0
         },
-        "fog_score": 1.5
-      },
-      {
-        "time": "2026-12-12T07:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 45
-        },
-        "fog_score": 4.5
-      },
-      {
-        "time": "2026-12-12T08:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 51
-        },
-        "fog_score": 5.1
+        "fog_score": 0.0
       }
     ],
     "twilight_phases": [
@@ -3830,12 +3858,16 @@
         "label": "Golden Hour",
         "start": "6:42 AM",
         "end": "7:42 AM",
-        "avg_fog_score": null
+        "avg_fog_score": 0.2
       }
     ],
-    "recommended_shoot_time": null,
-    "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:36.805451+00:00"
+    "recommended_shoot_time": {
+      "time": "6:42 AM",
+      "phase": "Golden Hour",
+      "fog_score": 0.2
+    },
+    "summary_text": "Best time to shoot: 6:42 AM \u2014 low fog (0.2) during Golden Hour.",
+    "updated_at": "2026-12-12T23:42:52.716102+00:00"
   },
   "phoenix": {
     "sunrise": "7:23 AM",
@@ -3848,8 +3880,8 @@
     "astronomical_twilight_begin": "6:55 AM",
     "astronomical_twilight_end": "5:48 PM",
     "day_length": 35862,
-    "sunrise_score": 3,
-    "sunset_score": 3,
+    "sunrise_score": 7,
+    "sunset_score": 9,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -3858,100 +3890,100 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T22:00:00",
+        "time": "2026-12-12T16:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 15
+          "total": 24
         },
-        "fog_score": 1.5
+        "fog_score": 2.4
       },
       {
-        "time": "2026-12-11T23:00:00",
+        "time": "2026-12-12T17:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 11
+          "total": 33
         },
-        "fog_score": 1.1
+        "fog_score": 3.3
       },
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 9
+          "total": 58
         },
-        "fog_score": 0.9
+        "fog_score": 5.8
       },
       {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 63
         },
-        "fog_score": 0.0
+        "fog_score": 6.3
       },
       {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 39
         },
-        "fog_score": 0.0
+        "fog_score": 3.9
       },
       {
-        "time": "2026-12-12T03:00:00",
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 29
         },
-        "fog_score": 0.0
+        "fog_score": 2.9
       },
       {
-        "time": "2026-12-12T04:00:00",
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 13
+          "total": 40
         },
-        "fog_score": 1.3
+        "fog_score": 4.0
       },
       {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 44
+          "total": 2
         },
-        "fog_score": 4.4
+        "fog_score": 0.2
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 65
+          "total": 25
         },
-        "fog_score": 6.5
+        "fog_score": 2.5
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 84
+          "total": 20
         },
-        "fog_score": 8.4
+        "fog_score": 2.0
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-13T02:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 82
+          "total": 26
         },
-        "fog_score": 8.2
+        "fog_score": 2.6
       },
       {
-        "time": "2026-12-12T09:00:00",
+        "time": "2026-12-13T03:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 67
+          "total": 25
         },
-        "fog_score": 6.7
+        "fog_score": 2.5
       }
     ],
     "twilight_phases": [
@@ -3970,7 +4002,7 @@
     ],
     "recommended_shoot_time": null,
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:38.010143+00:00"
+    "updated_at": "2026-12-12T23:42:53.289358+00:00"
   },
   "denver": {
     "sunrise": "7:12 AM",
@@ -3984,7 +4016,7 @@
     "astronomical_twilight_end": "5:06 PM",
     "day_length": 33804,
     "sunrise_score": 1,
-    "sunset_score": 4,
+    "sunset_score": 9,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -3993,31 +4025,39 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T22:00:00",
+        "time": "2026-12-12T16:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 22
+          "total": 35
         },
-        "fog_score": 2.2
+        "fog_score": 3.5
       },
       {
-        "time": "2026-12-11T23:00:00",
+        "time": "2026-12-12T17:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 57
+          "total": 27
         },
-        "fog_score": 5.7
+        "fog_score": 2.7
       },
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 71
+          "total": 21
         },
-        "fog_score": 7.1
+        "fog_score": 2.1
       },
       {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T19:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 17
+        },
+        "fog_score": 1.7
+      },
+      {
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -4025,68 +4065,60 @@
         "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 13
+          "total": 100
         },
-        "fog_score": 1.3
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T03:00:00",
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 100
         },
-        "fog_score": 0.0
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T04:00:00",
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 100
         },
-        "fog_score": 0.0
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 100
         },
-        "fog_score": 0.0
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 100
         },
-        "fog_score": 0.0
+        "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-13T02:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 86
         },
-        "fog_score": 0.0
+        "fog_score": 8.6
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-13T03:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 69
         },
-        "fog_score": 0.0
-      },
-      {
-        "time": "2026-12-12T09:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 6
-        },
-        "fog_score": 0.6
+        "fog_score": 6.9
       }
     ],
     "twilight_phases": [
@@ -4105,7 +4137,7 @@
     ],
     "recommended_shoot_time": null,
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:38.712313+00:00"
+    "updated_at": "2026-12-12T23:42:53.682141+00:00"
   },
   "austin": {
     "sunrise": "7:18 AM",
@@ -4118,8 +4150,8 @@
     "astronomical_twilight_begin": "6:51 AM",
     "astronomical_twilight_end": "5:58 PM",
     "day_length": 36779,
-    "sunrise_score": 2,
-    "sunset_score": 4,
+    "sunrise_score": 3,
+    "sunset_score": 5,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -4128,55 +4160,39 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T23:00:00",
+        "time": "2026-12-12T17:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 59
+          "total": 17
         },
-        "fog_score": 5.9
+        "fog_score": 1.7
       },
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 60
+          "total": 18
         },
-        "fog_score": 6.0
+        "fog_score": 1.8
       },
       {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 54
+          "total": 17
         },
-        "fog_score": 5.4
+        "fog_score": 1.7
       },
       {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 33
+          "total": 9
         },
-        "fog_score": 3.3
+        "fog_score": 0.9
       },
       {
-        "time": "2026-12-12T03:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 31
-        },
-        "fog_score": 3.1
-      },
-      {
-        "time": "2026-12-12T04:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 28
-        },
-        "fog_score": 2.8
-      },
-      {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 23
@@ -4184,7 +4200,15 @@
         "fog_score": 2.3
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-12T22:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 22
+        },
+        "fog_score": 2.2
+      },
+      {
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 31
@@ -4192,23 +4216,31 @@
         "fog_score": 3.1
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 23
+          "total": 42
         },
-        "fog_score": 2.3
+        "fog_score": 4.2
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 26
+          "total": 38
         },
-        "fog_score": 2.6
+        "fog_score": 3.8
       },
       {
-        "time": "2026-12-12T09:00:00",
+        "time": "2026-12-13T02:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 37
+        },
+        "fog_score": 3.7
+      },
+      {
+        "time": "2026-12-13T03:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 28
@@ -4216,12 +4248,12 @@
         "fog_score": 2.8
       },
       {
-        "time": "2026-12-12T10:00:00",
+        "time": "2026-12-13T04:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 29
+          "total": 35
         },
-        "fog_score": 2.9
+        "fog_score": 3.5
       }
     ],
     "twilight_phases": [
@@ -4240,7 +4272,7 @@
     ],
     "recommended_shoot_time": null,
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:39.914736+00:00"
+    "updated_at": "2026-12-12T23:42:54.489567+00:00"
   },
   "honolulu": {
     "sunrise": "6:59 AM",
@@ -4253,8 +4285,8 @@
     "astronomical_twilight_begin": "6:35 AM",
     "astronomical_twilight_end": "6:15 PM",
     "day_length": 39057,
-    "sunrise_score": 5,
-    "sunset_score": 5,
+    "sunrise_score": 8,
+    "sunset_score": 6,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -4263,87 +4295,7 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T19:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 31
-        },
-        "fog_score": 3.1
-      },
-      {
-        "time": "2026-12-11T20:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 32
-        },
-        "fog_score": 3.2
-      },
-      {
-        "time": "2026-12-11T21:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 38
-        },
-        "fog_score": 3.8
-      },
-      {
-        "time": "2026-12-11T22:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 42
-        },
-        "fog_score": 4.2
-      },
-      {
-        "time": "2026-12-11T23:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 45
-        },
-        "fog_score": 4.5
-      },
-      {
-        "time": "2026-12-12T00:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 52
-        },
-        "fog_score": 5.2
-      },
-      {
-        "time": "2026-12-12T01:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 46
-        },
-        "fog_score": 4.6
-      },
-      {
-        "time": "2026-12-12T02:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 42
-        },
-        "fog_score": 4.2
-      },
-      {
-        "time": "2026-12-12T03:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 46
-        },
-        "fog_score": 4.6
-      },
-      {
-        "time": "2026-12-12T04:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 25
-        },
-        "fog_score": 2.5
-      },
-      {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-12T13:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 33
@@ -4351,12 +4303,92 @@
         "fog_score": 3.3
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-12T14:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 31
+          "total": 29
         },
-        "fog_score": 3.1
+        "fog_score": 2.9
+      },
+      {
+        "time": "2026-12-12T15:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 25
+        },
+        "fog_score": 2.5
+      },
+      {
+        "time": "2026-12-12T16:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 26
+        },
+        "fog_score": 2.6
+      },
+      {
+        "time": "2026-12-12T17:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 29
+        },
+        "fog_score": 2.9
+      },
+      {
+        "time": "2026-12-12T18:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 36
+        },
+        "fog_score": 3.6
+      },
+      {
+        "time": "2026-12-12T19:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 40
+        },
+        "fog_score": 4.0
+      },
+      {
+        "time": "2026-12-12T20:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 32
+        },
+        "fog_score": 3.2
+      },
+      {
+        "time": "2026-12-12T21:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 12
+        },
+        "fog_score": 1.2
+      },
+      {
+        "time": "2026-12-12T22:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 22
+        },
+        "fog_score": 2.2
+      },
+      {
+        "time": "2026-12-12T23:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 22
+        },
+        "fog_score": 2.2
+      },
+      {
+        "time": "2026-12-13T00:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 12
+        },
+        "fog_score": 1.2
       }
     ],
     "twilight_phases": [
@@ -4370,12 +4402,16 @@
         "label": "Golden Hour",
         "start": "6:59 AM",
         "end": "7:59 AM",
-        "avg_fog_score": null
+        "avg_fog_score": 2.9
       }
     ],
-    "recommended_shoot_time": null,
-    "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:41.117611+00:00"
+    "recommended_shoot_time": {
+      "time": "6:59 AM",
+      "phase": "Golden Hour",
+      "fog_score": 2.9
+    },
+    "summary_text": "Best time to shoot: 6:59 AM \u2014 low fog (2.9) during Golden Hour.",
+    "updated_at": "2026-12-12T23:42:54.895246+00:00"
   },
   "nashville": {
     "sunrise": "6:49 AM",
@@ -4388,7 +4424,7 @@
     "astronomical_twilight_begin": "6:19 AM",
     "astronomical_twilight_end": "5:01 PM",
     "day_length": 35022,
-    "sunrise_score": 7,
+    "sunrise_score": 3,
     "sunset_score": 3,
     "moon_phase": {
       "value": 2.99,
@@ -4398,71 +4434,39 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T23:00:00",
+        "time": "2026-12-12T17:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 7
+          "total": 73
         },
-        "fog_score": 0.7
+        "fog_score": 7.3
       },
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 5
+          "total": 79
         },
-        "fog_score": 0.5
+        "fog_score": 7.9
       },
       {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 4
+          "total": 84
         },
-        "fog_score": 0.4
+        "fog_score": 8.4
       },
       {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 0.0
+          "total": 88
         },
-        "fog_score": 0.0
+        "fog_score": 8.8
       },
       {
-        "time": "2026-12-12T03:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 0.0
-        },
-        "fog_score": 0.0
-      },
-      {
-        "time": "2026-12-12T04:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 0.0
-        },
-        "fog_score": 0.0
-      },
-      {
-        "time": "2026-12-12T05:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 30
-        },
-        "fog_score": 3.0
-      },
-      {
-        "time": "2026-12-12T06:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 30
-        },
-        "fog_score": 3.0
-      },
-      {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -4470,28 +4474,60 @@
         "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 81
+          "total": 97
         },
-        "fog_score": 8.1
+        "fog_score": 9.7
       },
       {
-        "time": "2026-12-12T09:00:00",
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 94
+          "total": 98
         },
-        "fog_score": 9.4
+        "fog_score": 9.8
       },
       {
-        "time": "2026-12-12T10:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 83
+          "total": 98
         },
-        "fog_score": 8.3
+        "fog_score": 9.8
+      },
+      {
+        "time": "2026-12-13T01:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 96
+        },
+        "fog_score": 9.6
+      },
+      {
+        "time": "2026-12-13T02:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-13T03:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 95
+        },
+        "fog_score": 9.5
+      },
+      {
+        "time": "2026-12-13T04:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 28
+        },
+        "fog_score": 2.8
       }
     ],
     "twilight_phases": [
@@ -4510,7 +4546,7 @@
     ],
     "recommended_shoot_time": null,
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:41.810710+00:00"
+    "updated_at": "2026-12-12T23:42:55.283411+00:00"
   },
   "new-orleans": {
     "sunrise": "6:46 AM",
@@ -4524,7 +4560,7 @@
     "astronomical_twilight_end": "5:28 PM",
     "day_length": 36867,
     "sunrise_score": 3,
-    "sunset_score": 4,
+    "sunset_score": 3,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -4533,39 +4569,7 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T23:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 31
-        },
-        "fog_score": 3.1
-      },
-      {
-        "time": "2026-12-12T00:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 38
-        },
-        "fog_score": 3.8
-      },
-      {
-        "time": "2026-12-12T01:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 52
-        },
-        "fog_score": 5.2
-      },
-      {
-        "time": "2026-12-12T02:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 99
-        },
-        "fog_score": 9.9
-      },
-      {
-        "time": "2026-12-12T03:00:00",
+        "time": "2026-12-12T17:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -4573,7 +4577,7 @@
         "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T04:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -4581,7 +4585,7 @@
         "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-12T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -4589,7 +4593,7 @@
         "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -4597,7 +4601,7 @@
         "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -4605,7 +4609,7 @@
         "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -4613,7 +4617,7 @@
         "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T09:00:00",
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -4621,7 +4625,39 @@
         "fog_score": 10.0
       },
       {
-        "time": "2026-12-12T10:00:00",
+        "time": "2026-12-13T00:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-13T01:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-13T02:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-13T03:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 100
+        },
+        "fog_score": 10.0
+      },
+      {
+        "time": "2026-12-13T04:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 100
@@ -4645,7 +4681,7 @@
     ],
     "recommended_shoot_time": null,
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:42.499576+00:00"
+    "updated_at": "2026-12-12T23:42:55.690049+00:00"
   },
   "salt-lake-city": {
     "sunrise": "7:42 AM",
@@ -4658,8 +4694,8 @@
     "astronomical_twilight_begin": "7:11 AM",
     "astronomical_twilight_end": "5:31 PM",
     "day_length": 33429,
-    "sunrise_score": 9,
-    "sunset_score": 3,
+    "sunrise_score": 3,
+    "sunset_score": 6,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -4668,55 +4704,7 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T22:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 81
-        },
-        "fog_score": 8.1
-      },
-      {
-        "time": "2026-12-11T23:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 83
-        },
-        "fog_score": 8.3
-      },
-      {
-        "time": "2026-12-12T00:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 87
-        },
-        "fog_score": 8.7
-      },
-      {
-        "time": "2026-12-12T01:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 39
-        },
-        "fog_score": 3.9
-      },
-      {
-        "time": "2026-12-12T02:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 41
-        },
-        "fog_score": 4.1
-      },
-      {
-        "time": "2026-12-12T03:00:00",
-        "visibility": "unknown",
-        "cloud_cover": {
-          "total": 44
-        },
-        "fog_score": 4.4
-      },
-      {
-        "time": "2026-12-12T04:00:00",
+        "time": "2026-12-12T16:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 78
@@ -4724,7 +4712,47 @@
         "fog_score": 7.8
       },
       {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-12T17:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 74
+        },
+        "fog_score": 7.4
+      },
+      {
+        "time": "2026-12-12T18:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 67
+        },
+        "fog_score": 6.7
+      },
+      {
+        "time": "2026-12-12T19:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 60
+        },
+        "fog_score": 6.0
+      },
+      {
+        "time": "2026-12-12T20:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 60
+        },
+        "fog_score": 6.0
+      },
+      {
+        "time": "2026-12-12T21:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 66
+        },
+        "fog_score": 6.6
+      },
+      {
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 81
@@ -4732,7 +4760,15 @@
         "fog_score": 8.1
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-12T23:00:00",
+        "visibility": "unknown",
+        "cloud_cover": {
+          "total": 75
+        },
+        "fog_score": 7.5
+      },
+      {
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 85
@@ -4740,28 +4776,28 @@
         "fog_score": 8.5
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 80
+          "total": 91
         },
-        "fog_score": 8.0
+        "fog_score": 9.1
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-13T02:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 76
+          "total": 65
         },
-        "fog_score": 7.6
+        "fog_score": 6.5
       },
       {
-        "time": "2026-12-12T09:00:00",
+        "time": "2026-12-13T03:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 67
+          "total": 68
         },
-        "fog_score": 6.7
+        "fog_score": 6.8
       }
     ],
     "twilight_phases": [
@@ -4780,7 +4816,7 @@
     ],
     "recommended_shoot_time": null,
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:43.250019+00:00"
+    "updated_at": "2026-12-12T23:42:56.486976+00:00"
   },
   "yosemite": {
     "sunrise": "7:04 AM",
@@ -4793,8 +4829,8 @@
     "astronomical_twilight_begin": "6:34 AM",
     "astronomical_twilight_end": "5:09 PM",
     "day_length": 34497,
-    "sunrise_score": 0,
-    "sunset_score": 0,
+    "sunrise_score": 1,
+    "sunset_score": 8,
     "moon_phase": {
       "value": 2.99,
       "label": "Waxing Crescent",
@@ -4818,7 +4854,7 @@
     ],
     "recommended_shoot_time": null,
     "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:44.431444+00:00"
+    "updated_at": "2026-12-12T23:42:57.671603+00:00"
   },
   "joshua-tree": {
     "sunrise": "6:39 AM",
@@ -4841,7 +4877,7 @@
     },
     "fog_forecast": [
       {
-        "time": "2026-12-11T21:00:00",
+        "time": "2026-12-12T15:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 0.0
@@ -4849,7 +4885,7 @@
         "fog_score": 0.0
       },
       {
-        "time": "2026-12-11T22:00:00",
+        "time": "2026-12-12T16:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 0.0
@@ -4857,7 +4893,7 @@
         "fog_score": 0.0
       },
       {
-        "time": "2026-12-11T23:00:00",
+        "time": "2026-12-12T17:00:00",
         "visibility": "unknown",
         "cloud_cover": {
           "total": 0.0
@@ -4865,76 +4901,76 @@
         "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T00:00:00",
+        "time": "2026-12-12T18:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 10
+          "total": 0.0
         },
-        "fog_score": 1.0
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T01:00:00",
+        "time": "2026-12-12T19:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 40
+          "total": 0.0
         },
-        "fog_score": 4.0
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T02:00:00",
+        "time": "2026-12-12T20:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 85
+          "total": 0.0
         },
-        "fog_score": 8.5
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T03:00:00",
+        "time": "2026-12-12T21:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 100
+          "total": 0.0
         },
-        "fog_score": 10.0
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T04:00:00",
+        "time": "2026-12-12T22:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 100
+          "total": 0.0
         },
-        "fog_score": 10.0
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T05:00:00",
+        "time": "2026-12-12T23:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 98
+          "total": 0.0
         },
-        "fog_score": 9.8
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T06:00:00",
+        "time": "2026-12-13T00:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 59
+          "total": 0.0
         },
-        "fog_score": 5.9
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T07:00:00",
+        "time": "2026-12-13T01:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 100
+          "total": 0.0
         },
-        "fog_score": 10.0
+        "fog_score": 0.0
       },
       {
-        "time": "2026-12-12T08:00:00",
+        "time": "2026-12-13T02:00:00",
         "visibility": "unknown",
         "cloud_cover": {
-          "total": 81
+          "total": 0.0
         },
-        "fog_score": 8.1
+        "fog_score": 0.0
       }
     ],
     "twilight_phases": [
@@ -4948,11 +4984,15 @@
         "label": "Golden Hour",
         "start": "6:39 AM",
         "end": "7:39 AM",
-        "avg_fog_score": null
+        "avg_fog_score": 0.0
       }
     ],
-    "recommended_shoot_time": null,
-    "summary_text": "No optimal low-fog window during twilight today. Consider shooting at sunset or when fog clears.",
-    "updated_at": "2026-12-12T05:11:45.212684+00:00"
+    "recommended_shoot_time": {
+      "time": "6:39 AM",
+      "phase": "Golden Hour",
+      "fog_score": 0.0
+    },
+    "summary_text": "Best time to shoot: 6:39 AM \u2014 low fog (0.0) during Golden Hour.",
+    "updated_at": "2026-12-12T23:42:58.885620+00:00"
   }
 }
